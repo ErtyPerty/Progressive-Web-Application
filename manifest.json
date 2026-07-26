@@ -1,0 +1,10 @@
+{
+  "name": "Study Planner",
+  "short_name": "Planner",
+  "description": "A study planner PWA for managing assignments, revision tasks, and deadlines.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0d6efd"
+}

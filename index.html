@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0d6efd" />
+  <meta name="description" content="Study Planner PWA for managing assignments, revision tasks, and deadlines." />
+  <title>Campusflow LTD: Study Planner</title>
+
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+  <script type="module" src="assets/accessibility-widget.js"></script>
+</head>
+<body>
+  <header class="site-header shadow-sm">
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Campusflow LTD: Study Planner</a>
+
+        <accessibility-widget></accessibility-widget>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="pages/tasks.html">My Tasks</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="pages/task-form.html">Add Task</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section py-5">
+      <div class="container py-4 py-lg-5">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <span class="badge rounded-pill text-bg-primary mb-3">Progressive Web App</span>
+            <h1 class="display-4 fw-bold mb-3">
+              Keep your study plan organised in one place.
+            </h1>
+            <p class="lead text-secondary mb-4">
+              Track assignments, revision goals, and deadlines with a simple planner that works on desktop, mobile, and offline.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3">
+              <a class="btn btn-primary btn-lg" href="pages/tasks.html">View Tasks</a>
+              <a class="btn btn-outline-primary btn-lg" href="pages/task-form.html">Add a Task</a>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="card hero-card border-0 shadow-lg">
+              <div class="card-body p-4 p-lg-5">
+                <h2 class="h4 fw-bold mb-3">What you can do</h2>
+                <ul class="feature-list list-unstyled mb-0">
+                  <li>Create new study tasks</li>
+                  <li>Edit deadlines and priorities</li>
+                  <li>Delete finished work</li>
+                  <li>Use the app offline</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <div class="text-center mb-4 mb-lg-5">
+          <h2 class="fw-bold">Built by students for students</h2>
+          <p class="text-secondary mb-0">
+            Simple, responsive, and ready for your needs.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <article class="card feature-card h-100 border-0 shadow-sm">
+              <div class="card-body p-4">
+                <h3 class="h5 fw-bold">Responsive UI</h3>
+                <p class="mb-0 text-secondary">
+                  Designed to work cleanly on phones, tablets, and desktop screens.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article class="card feature-card h-100 border-0 shadow-sm">
+              <div class="card-body p-4">
+                <h3 class="h5 fw-bold">Organisation</h3>
+                <p class="mb-0 text-secondary">
+                  Create, read, update, and delete study tasks through the interface.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article class="card feature-card h-100 border-0 shadow-sm">
+              <div class="card-body p-4">
+                <h3 class="h5 fw-bold">Offline Ready</h3>
+                <p class="mb-0 text-secondary">
+                  Use the app and keep track even without an internet conneciton.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer py-4 mt-5">
+    <div class="container text-center">
+      <p class="mb-0">Study Planner PWA</p>
+    </div>
+  </footer>
+
+  <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
