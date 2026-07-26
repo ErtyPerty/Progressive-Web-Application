@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0d6efd" />
+  <meta
+    name="description"
+    content="Create and edit study tasks in the Study Planner PWA."
+  />
+  <title>Add Task | Study Planner</title>
+
+  <link rel="manifest" href="../manifest.json" />
+  <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="../styles.css" />
+  <script defer src="../app.js"></script>
+  <script type="module" src="../assets/accessibility-widget.js"></script>
+</head>
+<body>
+  <header class="site-header shadow-sm">
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="../index.html">Campusflow LTD: Study Planner</a>
+
+        <accessibility-widget></accessibility-widget>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="tasks.html">My Tasks</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="task-form.html">Add Task</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="py-5">
+    <section class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-9 col-xl-8">
+          <div class="mb-4">
+            <h1 id="formTitle" class="fw-bold mb-2">Add a New Task</h1>
+            <p class="text-secondary mb-0">
+              Create or update a study task, revision session, or deadline reminder.
+            </p>
+          </div>
+
+          <div class="card border-0 shadow-sm">
+            <div class="card-body p-4 p-md-5">
+              <form id="taskForm" autocomplete="off">
+                <input type="hidden" id="taskId" name="taskId" />
+
+                <div class="row g-3">
+                  <div class="col-md-12">
+                    <label for="title" class="form-label">Task Title</label>
+                    <input
+                      type="text"
+                      id="title"
+                      name="title"
+                      class="form-control form-control-lg"
+                      placeholder="e.g. Finish research draft"
+                      required
+                    />
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="subject" class="form-label">Subject</label>
+                    <input
+                      type="text"
+                      id="subject"
+                      name="subject"
+                      class="form-control"
+                      placeholder="e.g. Web Development"
+                      required
+                    />
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="dueDate" class="form-label">Due Date</label>
+                    <input
+                      type="date"
+                      id="dueDate"
+                      name="dueDate"
+                      class="form-control"
+                      required
+                    />
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="priority" class="form-label">Priority</label>
+                    <select id="priority" name="priority" class="form-select" required>
+                      <option value="">Select priority</option>
+                      <option value="low">Low</option>
+                      <option value="medium">Medium</option>
+                      <option value="high">High</option>
+                    </select>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="status" class="form-label">Status</label>
+                    <select id="status" name="status" class="form-select" required>
+                      <option value="pending">Pending</option>
+                      <option value="in-progress">In Progress</option>
+                      <option value="completed">Completed</option>
+                    </select>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="notes" class="form-label">Notes</label>
+                    <textarea
+                      id="notes"
+                      name="notes"
+                      rows="5"
+                      class="form-control"
+                      placeholder="Add any extra details here..."
+                    ></textarea>
+                  </div>
+                </div>
+
+                <div class="d-flex flex-wrap gap-3 mt-4">
+                  <button type="submit" class="btn btn-primary btn-lg" id="saveTaskBtn">
+                    Save Task
+                  </button>
+                  <a class="btn btn-outline-secondary btn-lg" href="tasks.html">Cancel</a>
+                </div>
+
+                <p id="formMessage" class="form-message mt-3 mb-0" aria-live="polite"></p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer py-4 mt-5">
+    <div class="container text-center">
+      <p class="mb-0">Study Planner PWA</p>
+    </div>
+  </footer>
+
+  <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
